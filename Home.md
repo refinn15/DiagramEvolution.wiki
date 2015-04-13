@@ -1,5 +1,5 @@
 1. Introduction
-2. Process
+2. process
 3. DiagramConstruction
 4. Arabe 2484
 5. LabelingPractices
