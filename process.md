@@ -1,10 +1,9 @@
 ##Process##
 1. Find manuscripts of Euclid’s *Elements*, namely Book 1, in different languages for comparison with one another
-a. Greek: D’Orville 301, contains books 1-13
-b. Greek:
-c. Latin:
-d. Arabic:
-e. Hebrew? 
+a. Greek: D’Orville 301, Bodleian, contains diagrams for books 1-13
+b. Latin: Latin 10257, bnf, contains diagrams without labels
+c. Arabic: Arabe 2484, bnf, contains diagrams through 2.11
+d. Hebrew? 
 2. Create catalog of the images of the diagrams, comparing with critical edition to make sure the text of the proposition matches up with the diagram drawn within it
 a. images of diagrams: csv file with columns imageNumber, folio, proposition, imageUrn
 b. text of propositions: csv file with columns folioStart, folioEnd, proposition, labelled as
