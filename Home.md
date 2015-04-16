@@ -2,7 +2,7 @@
 2. process
 3. DiagramConstruction
 4. Arabe 2484
-5. LabelingPractices
-6. DrawingPractices (incomplete)
+5. DrawingPractices (incomplete)
+6. LabelingPractices
 7. Transmission
 8. Bibliography
