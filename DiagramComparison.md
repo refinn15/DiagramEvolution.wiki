@@ -1,6 +1,8 @@
 ##Diagram Comparison##
 
-###Comparing Labeling Practices###
+In looking at these manuscripts, it became increasingly more evident to me that we have to take on a more nuanced view than that the diagrams were just simply blindly copied. This idea led to questions of method: what kind of comparisons can we do and what can we draw from them? We can pull up the same diagrams from the Greek and the Arabic manuscripts and see how they compare in details such as the physical drawing of the diagrams and the labels placed within them.
+
+###Labeling Practices###
 
 When comparing the manuscripts, it is important to know which manuscripts came first chronologically and from what language they were copied from so that one can make sense of the differences in the labeling. The Arabic manuscript comes from a Greek tradition and thus, one would expect the labels to match up in some way. The Latin manuscript is composed of only the statements of the propositions and does not contain any proofs of them. Therefore, the diagrams which go along with the propositions do not contain labels. This could be proof to the fact that the labels of the diagrams are actively used in the proofs of the propositions.
 
