@@ -1,13 +1,13 @@
-1. Introduction
-2. Process
-3. The Manuscripts
+1. [Introduction](https://github.com/refinn15/DiagramEvolution/wiki/Introduction)
+2. [Process](https://github.com/refinn15/DiagramEvolution/wiki/process)
+3. [The Manuscripts](https://github.com/refinn15/DiagramEvolution/wiki/The-Manuscripts)
       * D'Orville 301
       * Arabic 2484
       * Latin 10257
-4. DiagramConstruction
-5. Comparing Diagrams
+4. [Diagram Construction](https://github.com/refinn15/DiagramEvolution/wiki/DiagramConstruction)
+5. [Diagram Comparison](https://github.com/refinn15/DiagramEvolution/wiki/DiagramComparison)
       * Labeling Practices
       * Multiple Figures
-      * Drawing Practices (incomplete)
-6. Transmission
-7. Bibliography
+      * Drawing Practices
+6. [Transmission](https://github.com/refinn15/DiagramEvolution/wiki/Transmission)
+7. [Bibliography](https://github.com/refinn15/DiagramEvolution/wiki/Bibliography)
