@@ -2,7 +2,7 @@
 
 ###D'Orville 301###
 
-The D’Orville 301 was written in 888 AD and is the earliest classical Greek text extant today. It contains all thirteen books of Euclid’s *Elements* as well as diagrams for all of them. 
+The D’Orville 301 was written in 888 AD and is the earliest classical Greek text extant today. It contains all thirteen books of Euclid’s *Elements* as well as diagrams for all of the propositions. This manuscript contains a fair amount of damage and so some of the folio pages are illegible and the some of the diagrams are difficult to read.
 
 ###Arabe 2484###
 
@@ -13,3 +13,4 @@ Propositions 1-45 in Book 1 are all drawn in the same fashion – red lines acco
 
 ###Latin 10257###
 
+The Latin 10257 is comprised of the statements of the definitions, common notions, propositions, and corollaries in the *Elements* and the diagrams that go along with them until 53v. It does not contain any proofs for the statements which it presents. This means that there are many diagrams per folio page and it also means that each separate book of the *Elements* is not nearly as long page-wise as in the Greek and the Arabic manuscripts. The entire manuscript is only 89 folios or 177 pages of text. However, the numbering stops at 88r because whoever was assigning folio numbers, labeled two in a row with an 8. It was photographed in black and white bifolio spreads and so the ink color of the diagrams cannot be compared to the ink color of the text. 
