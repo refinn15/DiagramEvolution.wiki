@@ -10,5 +10,5 @@
       * Multiple Figures
       * Drawing Practices
 6. [Transmission](https://github.com/refinn15/DiagramEvolution/wiki/Transmission)
-7. [Looking to the Text]()
+7. [Looking to the Text](https://github.com/refinn15/DiagramEvolution/wiki/LookingToTheText)
 8. [Bibliography](https://github.com/refinn15/DiagramEvolution/wiki/Bibliography)
