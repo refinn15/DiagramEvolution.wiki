@@ -24,7 +24,7 @@ Another interesting error in the labeling can be seen in proposition 1.7. In thi
 
 ###Multiple Figures###
 
-In making the table, I also looked into how many figures were in each diagram because I wondered whether the placement of the figures had any meaning. For example, if there were two triangles in the Greek, would they appear in the same order in the Arabic or would they be in the opposite order? I had expected that they would be mirrored just as the labels, but the results were inconclusive. Six of the eleven propositions which contained multiple figures did appear in a mirroring fashion. However, four of them appeared in the same order and the final one was too damaged in the Greek manuscript to compare anything. From these results, one can presume that the order of the figures within the diagram is random and insignificant.
+In making the [table](https://github.com/refinn15/DiagramEvolution/blob/master/DiagramComparison.csv), I also looked into how many figures were in each diagram because I wondered whether the placement of the figures had any meaning. For example, if there were two triangles in the Greek, would they appear in the same order in the Arabic or would they be in the opposite order? I had expected that they would be mirrored just as the labels, but the results were inconclusive. Six of the eleven propositions which contained multiple figures did appear in a mirroring fashion. However, four of them appeared in the same order and the final one was too damaged in the Greek manuscript to compare the two. From these results, one can presume that the order of the figures within the diagram is random and insignificant and that in fact what matters is that the figures are all present.
 
 ###Drawing Practices###
 
