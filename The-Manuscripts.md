@@ -2,7 +2,7 @@
 
 ###D'Orville 301###
 
-The D’Orville 301 was written in 888 AD and is the earliest classical Greek text extant today. It contains all thirteen books of Euclid’s *Elements* as well as diagrams for all of the propositions. This manuscript contains a fair amount of damage and so some of the folio pages are illegible and the some of the diagrams are difficult to read. One can see that the ink color of the text is the same as that of the diagrams. There are scholia in the margins of the manuscript in both text and diagram form. However, the diagram scholia which are abundant at the start of the manuscript fizzle out towards the end of book 6.
+The D’Orville 301 was written in 888 AD and is the earliest classical Greek text extant today. It contains all thirteen books of Euclid’s *Elements* as well as diagrams for all of the propositions and corollaries. This manuscript contains a fair amount of damage and so some of the folio pages are illegible and some of the diagrams are difficult to read. One can see that the ink color of the text is the same as that of the diagrams. There are scholia in the margins of the manuscript in both text and diagram form. However, the diagram scholia which are abundant at the start of the manuscript fizzle out towards the end of book 6.
 
 ###Arabic 2484###
 
